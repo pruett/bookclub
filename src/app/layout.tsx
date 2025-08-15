@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+import { Toaster } from "@/components/ui/sonner";
+
 import "./globals.css";
 
 const geistSans = Geist({
@@ -13,24 +15,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "BookClub - Track Your Reading Journey",
-  description:
-    "Discover your next favorite book, track your reading progress, and connect with fellow book lovers in our vibrant community.",
-  keywords: [
-    "books",
-    "reading",
-    "book club",
-    "reading tracker",
-    "book recommendations",
-  ],
-  authors: [{ name: "BookClub Team" }],
-  openGraph: {
-    title: "BookClub - Track Your Reading Journey",
-    description:
-      "Discover your next favorite book, track your reading progress, and connect with fellow book lovers.",
-    type: "website",
-    locale: "en_US",
-  },
+  title: "Bookclub",
+  description: "Read in solitude. Grow as a team",
 };
 
 export default function RootLayout({
@@ -44,6 +30,7 @@ export default function RootLayout({
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
         {children}
+        <Toaster />
       </body>
     </html>
   );

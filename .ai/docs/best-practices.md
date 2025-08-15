@@ -37,13 +37,7 @@ When adding third-party dependencies:
 - Group related functionality together
 - Use consistent naming conventions
 
-### Testing
-
-- Write tests for new functionality
-- Maintain existing test coverage
-- Test edge cases and error conditions
-
-## Architecture Notes
+## Next.js Architecture Notes
 
 ### Project Structure
 - `src/app/` - Next.js 15 App Router pages and layouts
@@ -112,7 +106,7 @@ export default async function Page() {
 'use client'
 
 import { createContext, useContext } from 'react'
-import type { Blog } from '@/lib/db/schema'
+import type { Blog } from '@/db/schema'
 
 type BlogContextValue = Blog[]
 
